@@ -1,0 +1,174 @@
+---
+import Facebook from "../assets/facebook.astro";
+import IconPhone from "../assets/iconPhone.astro";
+import Instagram from "../assets/instagram.astro";
+import Mail from "../assets/mail.astro";
+---
+
+<footer>
+  <div class="main-footer">
+    <div class="space" id="container-logo-instituto">
+      <a href="/" class="logo" id="logo-instituto">
+        <img
+          src="https://blueswan.com.ar/wp-content/uploads/2023/12/logo-blue-swan.png"
+          alt="logo de BlueSwan"
+        />
+      </a>
+    </div>
+    <div class="space" id="contact">
+      <h4>Contacto</h4>
+      <ul>
+        <li>
+          Av. Mitre 974 Avellaneda
+          <br />
+          Gran Buenos Aires - CP 1870
+        </li>
+        <li><IconPhone /><span>Tel.(11) 2201-0625</span></li>
+        <li><IconPhone /><span>Cel.(11) 5064-4660</span></li>
+        <li><Mail /><span>info@blueswan.com.ar</span></li>
+      </ul>
+    </div>
+    <div class="space">
+      <a
+        href="http://qr.afip.gob.ar/?qr=BD6aah1CtPTk6heQbY8Osw,,"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="logo"
+      >
+        <img src="/afip.jpg" id="logo-afip" alt="logo de persona fiscal" />
+      </a>
+    </div>
+    <div class="space">
+      <div class="logo" id="logo-cambidge">
+        <img src="/cambridge.jpg" alt="logo de cambridge" />
+      </div>
+    </div>
+  </div>
+  <div class="container-created-by">
+    <div class="created-by">
+      <span>Created by Máximo Penacino</span>
+      <div class="social-media">
+        <Facebook />
+        <Instagram />
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+  footer {
+    background-color: #1c1c1c;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main-footer {
+    width: 80%;
+    max-width: 1080px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* height: 215px; */
+    /* gap: 10px;
+    margin: 60px 0; */
+    padding: 65px 0;
+  }
+
+  .main-footer .space {
+    text-align: left;
+    /* padding-left: 14px; */
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: start;
+  }
+
+  .main-footer #container-logo-instituto {
+    justify-content: start;
+  }
+
+  .main-footer #container-logo-instituto img {
+    cursor: pointer;
+  }
+
+  .main-footer .logo {
+    max-width: 65px;
+    height: auto;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: contain;
+      filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.8));
+    }
+  }
+
+  /*Tamaño de cada logo*/
+  .main-footer #logo-instituto {
+    max-width: 150px;
+  }
+
+  .main-footer #logo-cambidge {
+    max-width: 140px;
+  }
+
+  .main-footer #contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    padding-left: 0;
+
+    h4 {
+      font-size: 25px;
+      color: #ffffff;
+      padding-bottom: 10px;
+      line-height: 1em;
+      font-weight: 500;
+    }
+  }
+
+  .main-footer #logo-afip {
+    cursor: pointer;
+  }
+
+  .main-footer #contact ul {
+    display: flex;
+    flex-direction: column;
+    /* margin-top: 15px; */
+    list-style: none;
+    line-height: 1.8em;
+
+    li {
+      margin-bottom: 0.5em;
+      font-size: 14px;
+      display: flex;
+      gap: 5px;
+    }
+  }
+
+  .container-created-by {
+    background-color: #006cd1;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 15px 0 5px;
+  }
+
+  .created-by {
+    width: 80%;
+    max-width: 1080px;
+    display: flex;
+    justify-content: space-between;
+
+    span {
+      font-weight: 700;
+      font-size: 12px;
+      display: flex;
+      align-self: center;
+      padding-bottom: 10px;
+    }
+  }
+</style>

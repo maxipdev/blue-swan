@@ -1,0 +1,142 @@
+---
+import Mail from "../assets/mail.astro";
+import Phone from "../assets/iconPhone.astro";
+import Instagram from "../assets/instagram.astro";
+import Facebook from "../assets/facebook.astro";
+---
+
+<header>
+  <div class="mega-container-social-media">
+    <div class="container-social-media">
+      <div>
+        <Phone />
+        <span>11 2201 0625</span>
+      </div>
+      <div>
+        <Mail />
+        <span>info@blueswan.com.ar</span>
+      </div>
+      <div>
+        <Facebook />
+        <Instagram />
+      </div>
+    </div>
+  </div>
+  <div class="main-header">
+    <a href="/" class="logo">
+      <img src="../logo.jpg" alt="" />
+    </a>
+    <nav>
+      <a class="selected" href="/">Home</a>
+      <a href="/instituto">Instituto</a>
+      <a href="/servicios">Servicios</a>
+      <a href="/cursos">cursos</a>
+      <a href="/examenes">examenes</a>
+      <a href="/viajes">viajes</a>
+      <a href="/empresas">empresas</a>
+      <a href="/contacto">contacto</a>
+      <a class="classroom" href="/plataforma">plataforma</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+  header {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.1);
+    z-index: 5;
+    background-color: #fff;
+  }
+
+  .mega-container-social-media {
+    background-color: #139ef4;
+    width: 100%;
+    padding: 6px;
+    line-height: 1em;
+  }
+
+  .container-social-media {
+    display: flex;
+    color: #fff;
+    gap: 14px;
+    height: 20px;
+    width: 100%;
+    justify-content: start;
+    width: 80%;
+    max-width: 1080px;
+    margin: auto;
+  }
+
+  .container-social-media div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    span {
+      font-size: 12px;
+      font-weight: 500;
+    }
+  }
+
+  .container-social-media div:last-child {
+    gap: 5px;
+  }
+
+  .main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 130px;
+    width: 80%;
+    max-width: 1080px;
+  }
+
+  .main-header .logo {
+    max-width: 100px;
+    height: auto;
+    background-color: black;
+  }
+
+  .main-header .logo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+  }
+
+  nav {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    gap: 25px;
+    margin-left: 15px;
+  }
+
+  nav a {
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  nav .selected {
+    color: #2ea3f2;
+  }
+
+  nav a:hover {
+    filter: brightness(1.25);
+  }
+
+  nav .classroom {
+    background-color: #2b9ef4;
+    color: #fff;
+    padding: 5px;
+  }
+</style>

@@ -1,0 +1,76 @@
+---
+import Checkbox from "../assets/checkbox.astro";
+import Wrapper from "../layouts/Wrapper.astro";
+import SectionTitle from "./SectionTitle.astro";
+---
+
+<section class="container-adventages">
+  <Wrapper>
+    <SectionTitle
+      title="Cursos presenciales y virtuales!"
+      description="te esperamos"
+    />
+    <div class="grid">
+      <div class="container-lista">
+        <ul>
+          <li><Checkbox /><span> Cursos grupales</span></li>
+          <li><Checkbox /><span> Clases personalizadas</span></li>
+          <li><Checkbox /><span> Cursos online con plataforma propia</span></li>
+          <li><Checkbox /><span> Clases de conversación</span></li>
+          <li><Checkbox /><span> Viajes de estudio a Inglaterra</span></li>
+          <li><Checkbox /><span> Clases a empresas</span></li>
+        </ul>
+      </div>
+      <div class="container-img">
+        <img
+          src="/adventages-img.png"
+          alt="imagen ilustrativa de las ventajas que se obtiene estudiando en el instituto blue swan"
+        />
+      </div>
+    </div>
+  </Wrapper>
+</section>
+
+<style>
+  .container-adventages {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4% 0;
+  }
+
+  .container-adventages .grid {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .container-adventages .grid .container-lista {
+    display: flex;
+    align-items: center;
+
+    li {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-bottom: 30px;
+
+      span {
+        font-size: 18px;
+        font-weight: 600;
+        color: #333;
+      }
+    }
+  }
+
+  .container-adventages .grid .container-img {
+    max-width: 47.25%;
+
+    img {
+      width: 100%;
+      object-fit: contain;
+      display: block;
+      height: auto;
+    }
+  }
+</style>

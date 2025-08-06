@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/OpenSans-VariableFont.woff2") format("woff2");
+  font-weight: 1 999;
+  font-stretch: 75% 125%;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/OpenSans-Italic-VariableFont.woff2") format("woff2");
+  font-weight: 1 999;
+  font-stretch: 75% 125%;
+  font-style: italic;
+}

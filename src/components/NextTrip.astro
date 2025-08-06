@@ -1,0 +1,69 @@
+---
+import CardLayout from "../layouts/CardLayout.astro";
+---
+
+<article class="container-next-trip">
+  <CardLayout>
+    <div class="next-trip">
+      <div class="container-img">
+        <img
+          src="/avion.png"
+          alt="imagen ilustrativa del próximo viaje con el instituto blue swan"
+        />
+      </div>
+      <div class="container-info">
+        <h1>Próximo viaje <strong>"Julio 2026"</strong></h1>
+        <h3>Reuniones informativas: <br /> Mayo 2025 - Consultar</h3>
+        <p>Abierto a la comunidad</p>
+        <button class="btn">Reserva tu lugar</button>
+      </div>
+    </div>
+  </CardLayout>
+</article>
+
+<style>
+  .container-next-trip {
+    display: flex;
+    justify-content: center;
+    padding: 0 0 4% 0;
+  }
+
+  .next-trip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .next-trip .container-info {
+    text-align: center;
+    h1 {
+      color: #000;
+      font-weight: 500;
+      font-size: 30px;
+      font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+      margin: 30px 0;
+
+      strong {
+        color: red;
+      }
+    }
+
+    h3 {
+      color: #000;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    p {
+      margin: 20px 0;
+      font-size: 15px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+  }
+
+  .container-img {
+    display: flex;
+    align-items: center;
+  }
+</style>

@@ -1,0 +1,99 @@
+---
+import CircleCheck from "../assets/CircleCheck.astro";
+import CardLayout from "../layouts/CardLayout.astro";
+import SectionTitle from "./SectionTitle.astro";
+---
+
+<section class="trip">
+  <CardLayout>
+    <SectionTitle
+      title="Viajá a Inglaterra con el  Instituto Blue Swan"
+      description="viajes"
+    />
+
+    <div class="container-info">
+      <div class="container-img">
+        <img
+          src="/viaje.png"
+          alt="imagen del viaje de estudios a inglaterra con el instituto blue swan"
+        />
+      </div>
+      <div class="container-list">
+        <h2>Viajes de estudios</h2>
+        <ul>
+          <li>
+            <CircleCheck />
+            <span
+              >Cursada en prestigiosas entidades educativas de
+              Oxford,Inglaterra.
+            </span>
+          </li>
+          <li>
+            <CircleCheck />
+            <span>Estadía en casas de familia en la ciudad de Oxford.</span>
+          </li>
+          <li>
+            <CircleCheck />
+            <span> Estadía en Londres + recorridos turísticos.</span>
+          </li>
+          <li>
+            <CircleCheck />
+            <span> Excursiones a Cambridge, Stratford y Bath. </span>
+          </li>
+          <li>
+            <CircleCheck /><span>Visitas guiadas en la ciudad de Oxford.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </CardLayout>
+</section>
+
+<style>
+  .trip {
+    display: flex;
+    justify-content: center;
+    padding: 0 0 4% 0;
+  }
+
+  .trip .container-info {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .trip .container-info .container-img {
+    max-width: 50%;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: contain;
+    }
+  }
+
+  .trip .container-info .container-list {
+    margin-left: 50px;
+
+    h2 {
+      margin-bottom: 35px;
+      color: #000;
+      font-weight: 500;
+      font-size: 30px;
+      font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+    }
+  }
+
+  .trip .container-info .container-list li {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding-bottom: 50px;
+
+    span {
+      font-size: 18px;
+      font-weight: 600;
+      font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+    }
+  }
+</style>

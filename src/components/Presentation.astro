@@ -1,0 +1,52 @@
+<section class="container-presentation">
+  <div class="presentation">
+    <div>
+      <h1 class="title">Instituto Blue Swan.</h1>
+      <h2 class="description"><span>Enseñansa de ingles y portugués</span></h2>
+      <button class="btn">Abierta la inscripción</button>
+    </div>
+  </div>
+</section>
+
+<style>
+  .container-presentation {
+    width: 100%;
+    background-image: url("/banner.png");
+    background-size: contain;
+    height: 410px;
+    background-position: top right;
+    background-repeat: no-repeat;
+    position: relative;
+  }
+
+  .presentation {
+    max-width: 100%;
+    height: 100%;
+
+    /* centrado */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centra verticalmente */
+    align-items: center; /* centra horizontalmente */
+    text-align: left;
+    transform: translateX(-24%);
+  }
+
+  .presentation .title {
+    font-size: 55px;
+    margin-bottom: 25px;
+    color: #333;
+    line-height: 1em;
+    font-weight: 500;
+    font-family: "EB Garamond";
+  }
+
+  .presentation .description {
+    margin-bottom: 30px;
+    font-size: 21px;
+    font-weight: 500;
+    span {
+      font-size: x-large;
+    }
+  }
+</style>
